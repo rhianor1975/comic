@@ -1,0 +1,1 @@
+{ "identifier": "default", "description": "What the screen may do: ask the app, and hear about dropped files", "windows": ["main"], "permissions": ["core:default"] }

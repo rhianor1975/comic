@@ -1,0 +1,28 @@
+*{box-sizing:border-box;margin:0}
+:root{--bg:#171a21;--bar:#10131a;--panel:#262b36;--over:#38404f;--ink:#f2efe8;--dim:#a3abbb;--gold:#e9b44c;--on:#17130a}
+html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:20px/1.35 system-ui,"Segoe UI","Noto Sans",sans-serif;user-select:none;-webkit-user-select:none;cursor:default}
+button,input{font:inherit;color:inherit;border:0;background:none}
+:focus-visible{outline:3px solid #7cc4ff;outline-offset:2px}[hidden]{display:none!important}
+.gold{background:var(--gold);color:var(--on);border-radius:10px;padding:12px 26px;font-weight:600}.gold:hover{background:#f3c566}
+.plain{background:var(--panel);border-radius:10px;padding:12px 26px}.plain:hover{background:var(--over)}
+#start{height:100%;overflow:auto;padding:6vh 24px 24px;text-align:center}#start h1{font-size:44px}#start p{color:var(--dim);margin:12px 0 18px}
+#recent{max-width:680px;margin:44px auto 0;text-align:left}#recent h2{font-size:22px;margin-bottom:12px}
+#list button{display:flex;justify-content:space-between;gap:20px;width:100%;background:var(--panel);border-radius:10px;padding:13px 18px;margin-bottom:9px;text-align:left}#list button:hover{background:var(--over)}
+#list span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#list em{font-style:normal;color:var(--dim);flex:none}
+#read{position:fixed;inset:0;background:#141414;overflow:hidden;transition:background-color .2s;touch-action:none}
+#stage{position:absolute;left:0;top:0;transform-origin:0 0;display:flex}#stage.move{transition:transform .28s ease}#stage img{display:block;flex:none;pointer-events:none}
+#spot{position:absolute;box-shadow:0 0 0 300vmax #000000eb;pointer-events:none}#spot.move{transition:left .28s ease,top .28s ease,width .28s ease,height .28s ease}
+#bar{position:fixed;left:0;right:0;bottom:0;height:46px;background:var(--bar);display:flex;gap:22px;align-items:center;padding:0 14px;font-size:19px;white-space:nowrap}
+#bar button{border-radius:8px;padding:4px 14px}#bar button:hover{background:var(--over)}#menu-btn{background:var(--panel);font-weight:600}#keys-btn{color:var(--dim)}
+#name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;color:var(--dim)}
+#menu{position:fixed;left:12px;bottom:56px;width:400px;max-width:calc(100vw - 24px);max-height:calc(100vh - 70px);overflow:auto;background:var(--panel);border-radius:12px;padding:8px;box-shadow:0 10px 40px #000c}
+#menu button{display:flex;justify-content:space-between;width:100%;padding:6px 14px;border-radius:7px;text-align:left}#menu button:hover,#menu button:focus{background:var(--over);outline:0}#menu button.on{background:var(--gold);color:var(--on)}#menu button:disabled{opacity:.4;background:none}
+#menu hr{border:0;border-top:1px solid #454c5b;margin:5px 8px}#menu kbd{font:inherit;opacity:.75}
+#end{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center}#end div{background:var(--bg);border-radius:14px;padding:32px;max-width:640px;text-align:center}#end p{font-size:23px;margin-bottom:22px;overflow-wrap:anywhere}
+dialog{background:var(--bg);color:var(--ink);border:0;border-radius:14px;padding:26px 30px;max-width:94vw;max-height:94vh;overflow:auto;margin:auto}dialog::backdrop{background:#000b}dialog h2{margin-bottom:14px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:5px 24px;margin-bottom:20px}dt{color:var(--gold);white-space:nowrap}dd{margin:0}
+#goto form{display:flex;gap:12px}#goto input{background:var(--panel);border-radius:10px;padding:10px 14px;width:150px;user-select:text;-webkit-user-select:text}
+#say{position:fixed;left:50%;top:24px;transform:translateX(-50%);background:var(--panel);border-radius:10px;padding:12px 22px;box-shadow:0 8px 30px #000a;max-width:86vw;overflow-wrap:anywhere}
+#drop{position:fixed;inset:14px;border:4px dashed var(--gold);border-radius:18px;background:#171a21d9;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700}
+@media(max-width:760px){#keys-btn{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["engine", "server", "comic", "tray"]
+default-members = ["engine", "server"]
+
+[profile.release]
+lto = "thin"
+strip = true
+
+# Pictures are far too slow to work with otherwise.
+[profile.dev.package."*"]
+opt-level = 3
+
+[patch.crates-io]
+unrar_sys = { path = "vendor/unrar_sys" }

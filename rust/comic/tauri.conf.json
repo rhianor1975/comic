@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Comic",
+  "identifier": "org.genericcomics.comic",
+  "build": { "frontendDist": "ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{ "create": false, "title": "Comic", "width": 1200, "height": 860, "minWidth": 640, "minHeight": 480, "center": true, "preventOverflow": true, "backgroundColor": "#171a21" }],
+    "security": { "csp": "default-src 'self'; img-src 'self' blob:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost" }
+  },
+  "bundle": {
+    "active": true,
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "category": "Entertainment",
+    "shortDescription": "A comic reader",
+    "fileAssociations": [
+      { "ext": ["cbz"], "name": "Comic book", "description": "Comic book", "mimeType": "application/vnd.comicbook+zip", "role": "Viewer" },
+      { "ext": ["cbr"], "name": "Comic book (RAR)", "description": "Comic book", "mimeType": "application/vnd.comicbook-rar", "role": "Viewer" },
+      { "ext": ["cb7"], "name": "Comic book (7z)", "description": "Comic book", "mimeType": "application/x-cb7", "role": "Viewer" }
+    ],
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": { "installMode": "currentUser", "installerIcon": "icons/icon.ico" }
+    }
+  }
+}

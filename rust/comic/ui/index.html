@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Comic</title><link rel="stylesheet" href="style.css"></head><body>
+<main id="start"><h1>Comic</h1><p>Drop a comic here, or</p><button id="open" class="gold">Open comic…</button>
+<section id="recent" hidden><h2>Carry on reading</h2><div id="list"></div></section></main>
+<div id="read" hidden><div id="stage"></div><div id="spot" hidden></div></div>
+<div id="end" hidden><div><p></p><button class="gold">Read next</button> <button class="plain">Stay here</button></div></div>
+<footer id="bar" hidden><button id="menu-btn" aria-haspopup="menu" aria-expanded="false">☰&ensp;Menu</button><span id="name"></span><span id="where" role="status"></span><button id="keys-btn">? Keys</button></footer>
+<div id="menu" role="menu" hidden></div>
+<dialog id="keys"><h2>Keys</h2><dl></dl><form method="dialog"><button class="gold">Close</button></form></dialog>
+<dialog id="goto"><h2>Go to page</h2><form method="dialog"><input id="page" type="number" min="1" aria-label="Page"><button class="gold" value="go">Go</button></form></dialog>
+<div id="say" role="alert" hidden></div><div id="drop" hidden>Drop to open</div>
+<script src="app.js"></script></body></html>

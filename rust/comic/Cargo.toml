@@ -1,0 +1,14 @@
+[package]
+name = "comic"
+version = "1.0.0"
+description = "Comic"
+edition = "2024"
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+engine = { path = "../engine" }
+serde_json = "1"
+tauri = "2.13"
+tauri-plugin-dialog = "2"
