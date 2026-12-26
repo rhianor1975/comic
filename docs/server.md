@@ -23,8 +23,8 @@ Without the menu bar: `comicserver --headless --folder PATH [--folder PATH …] 
 
 `comics-server` is one plain program. The first time, tell it where the comics are; it remembers:
 
-    chmod +x comics-server_1.0.0_linux_x64
-    ./comics-server_1.0.0_linux_x64 --folder ~/Comics --lan
+    tar -xzf Comics-Server_1.0.0_linux_x64.tar.gz
+    ./comics-server --folder ~/Comics --lan
 
 Leave out `--lan` to answer only on this computer. `--help` lists the rest. To start it with the computer, make it a
 systemd user service.

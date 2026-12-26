@@ -35,7 +35,7 @@ Open a comic with it, then: `→` next, `←` back, `1` whole page, `2` full wid
 
 ## Comics Server
 
-1. Start it and choose the folder that holds your comics. On Linux: `./comics-server_1.0.0_linux_x64 --folder ~/Comics`.
+1. Start it and choose the folder that holds your comics. On Linux, unpack it and run `./comics-server --folder ~/Comics`.
 2. Your library opens at `http://127.0.0.1:7788`.
 3. To read on a phone or tablet, tick **Allow Other Devices on My Network** in its menu (on Linux: `--lan`).
 
